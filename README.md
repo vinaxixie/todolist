@@ -1,42 +1,92 @@
-# todolistt
+# 📝 TodoList Web App
 
-This template should help get you started developing with Vue 3 in Vite.
+A modern **TodoList web application** built with **Vue.js 3** and **Tailwind CSS v3**.  
+This project uses **client-side state management only** (no backend or API).
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🚀 Features
 
-## Recommended Browser Setup
+- 🔐 Client-side Login (no API)
+- ➕ Add tasks
+- ✏️ Edit tasks
+- 🗑️ Delete tasks
+- ⭐ Mark tasks as important
+- ✅ Mark tasks as completed
+- 📋 Task filters (All, Important, Completed)
+- 🌙☀️ Dark & Light theme toggle
+- 📱 Responsive UI
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Type Support for `.vue` Imports in TS
+## 🛠️ Tech Stack
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- **Vue.js 3** (Composition API)
+- **Tailwind CSS v3**
+- **TypeScript**
+- **Pinia** (State Management)
+- **Vue Router**
+- **Prettier** (Code Formatter)
+- **Vite**
+- **pnpm**
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 📂 Project Structure
 
-## Project Setup
-
-```sh
+```bash
+src/
+├── assets/              # Styles & animations
+├── components/          # Reusable components
+├── stores/              # Pinia stores (tasks, theme, auth)
+├── views/               # Pages (Login, Dashboard, etc.)
+│   └── dashboard/
+├── router/              # Route management
+├── App.vue
+└── main.ts
+⚙️ Installation & Setup
+1️⃣ Clone Repository
+git clone https://github.com/vinaxixie/todolist.git
+2️⃣ Go to Project Folder
+cd todolist
+3️⃣ Install Dependencies
 pnpm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+4️⃣ Run Development Server
 pnpm dev
-```
+Open in browser:
 
-### Type-Check, Compile and Minify for Production
+http://localhost:5173
+🔐 Authentication Notes
+Login is handled locally (client-side only)
 
-```sh
+No backend or API integration
+
+Authentication state is managed using Pinia
+
+🎨 Theme
+Supports Dark Mode and Light Mode
+
+Theme state is stored and managed with Pinia
+
+🧪 Build for Production
 pnpm build
-```
+📌 Notes
+No API or database used
+
+Suitable for learning:
+
+Vue 3
+
+Tailwind CSS
+
+Pinia
+
+TypeScript
+
+Ideal for frontend practice or coursework
+
+📄 License
+This project is licensed under the MIT License.
+
+👨‍💻 Author
+Developed by Vinaxixie
