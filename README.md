@@ -44,19 +44,23 @@ src/
 ├── router/              # Route management
 ├── App.vue
 └── main.ts
+
+
 ⚙️ Installation & Setup
 1️⃣ Clone Repository
 git clone https://github.com/vinaxixie/todolist.git
+
 2️⃣ Go to Project Folder
 cd todolist
+
 3️⃣ Install Dependencies
 pnpm install
+
 4️⃣ Run Development Server
 pnpm dev
-Open in browser:
 
-http://localhost:5173
 🔐 Authentication Notes
+
 Login is handled locally (client-side only)
 
 No backend or API integration
@@ -64,13 +68,16 @@ No backend or API integration
 Authentication state is managed using Pinia
 
 🎨 Theme
+
 Supports Dark Mode and Light Mode
 
 Theme state is stored and managed with Pinia
 
 🧪 Build for Production
 pnpm build
+
 📌 Notes
+
 No API or database used
 
 Suitable for learning:
@@ -86,7 +93,10 @@ TypeScript
 Ideal for frontend practice or coursework
 
 📄 License
+
 This project is licensed under the MIT License.
 
 👨‍💻 Author
+
 Developed by Vinaxixie
+CodingCamp – January 2026
